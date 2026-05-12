@@ -1,2 +1,1 @@
-# Instagram_Profile_Downloader
-Downloads a user's Instagram profile picture by entering their username.
+ Downloads a user's Instagram profile picture by entering their username. Language: Python. Library: tkinter, instaloader.
